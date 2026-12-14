@@ -11,7 +11,7 @@
 | [Data flows](data-flows.md) | Предварительные сценарии движения данных. |
 | [Tech stack](tech-stack.md) | Предлагаемые технологии и обоснование. |
 | [Integrations](integrations.md) | Todoist, Google Calendar, Obsidian и внешние адаптеры. |
-| [AI](ai.md) | MCP-интерфейс, встроенный ассистент и ретроспективы. |
+| [AI](ai.md) | MCP-интерфейс, BYOK, AI-powered features и расширяемые аналитические сценарии. |
 | [Security](security.md) | Требования из концепции к безопасности и разграничению доступа. |
 | [Deployment](deployment.md) | Развёртывание и эксплуатация. |
 | [Website](website/README.md) | Страницы, навигация и предварительное наполнение. |
