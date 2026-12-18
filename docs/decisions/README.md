@@ -23,7 +23,7 @@
 | Система «орбит» | Концепция не утверждена |
 | Архитектура | Семь микросервисов: Identity, Works, Integrations, Gamification, Analytics, AI, Notification. Детали взаимодействия и схемы данных открыты ([0023](0023-service-decomposition.md), [0012](0012-microservices.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)) |
-| Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ; Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md)) |
+| Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
@@ -69,3 +69,4 @@
 | 0025 | [Документация — правила тематических коммитов и фиксации решений](0025-documentation-decisions-policy.md) | Процесс / Редакционное изменение | Принято |
 | 0026 | [Архитектура — PostgreSQL и Database per Service](0026-database-per-service.md) | Архитектура | Принято |
 | 0027 | [Архитектура — Transactional Outbox и идемпотентная обработка событий](0027-transactional-outbox.md) | Архитектура | Принято |
+| 0028 | [Архитектура — маршрутизация событий RabbitMQ через Topic Exchange](0028-rabbitmq-topic-exchange.md) | Архитектура | Принято |
