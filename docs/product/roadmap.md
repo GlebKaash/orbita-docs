@@ -19,7 +19,7 @@
 - Transactional Outbox для публикации событий и идемпотентная обработка у получателей.
 - Spring Scheduler и сохранение состояния запланированных операций в PostgreSQL.
 - Базовый frontend: React, TypeScript, Vite и SPA с организацией кода Package by Feature.
-- Docker, Docker Compose, Nginx и CI.
+- Docker, Docker Compose, Nginx; CI/CD через GitHub Actions и GHCR в пределах бесплатного использования, с первоначальным ручным запуском развёртывания.
 
 **Результат:** пользователь может зарегистрироваться или получить аккаунт, войти и работать со своими данными.
 

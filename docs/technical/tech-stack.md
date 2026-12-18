@@ -27,7 +27,7 @@
 | Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
 | Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
 | Reverse proxy и раздача frontend | Nginx, утверждено |
-| CI/CD | GitHub Actions |
+| CI/CD и реестр контейнеров | GitHub Actions + GitHub Container Registry (GHCR) в пределах бесплатного использования, утверждено |
 | Наблюдаемость | Actuator, Micrometer, OpenTelemetry |
 
 ### Обоснование
