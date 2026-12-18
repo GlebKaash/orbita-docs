@@ -21,7 +21,7 @@
 | Мобильный веб | Адаптивный интерфейс / PWA |
 | AI | Spring AI, утверждено; версия уточняется |
 | HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
-| S3 | Совместимый Java SDK |
+| Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
 | Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
 | Тесты | JUnit, Testcontainers, MockWebServer/WireMock |
 | Контейнеры | Docker Compose |
