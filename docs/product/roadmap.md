@@ -15,7 +15,7 @@
 - PostgreSQL, Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
 - Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
 - Разграничение пользовательских данных.
-- Начальный REST API и RabbitMQ для асинхронного обмена событиями.
+- Начальный REST API, генерация OpenAPI по Code-first через springdoc-openapi в CI/CD и RabbitMQ для асинхронного обмена событиями.
 - Transactional Outbox для публикации событий и идемпотентная обработка у получателей.
 - Spring Scheduler и сохранение состояния запланированных операций в PostgreSQL.
 - Базовый frontend: React, TypeScript, Vite и SPA с организацией кода Package by Feature.

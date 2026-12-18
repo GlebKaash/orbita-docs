@@ -12,7 +12,7 @@
 | Основная БД | PostgreSQL, утверждено: один экземпляр, отдельная БД на каждый сервис |
 | ORM и доступ к данным | Spring Data JPA + Hibernate, утверждено |
 | Миграции | Liquibase, утверждено |
-| API | REST + OpenAPI |
+| API | REST + OpenAPI (Code-first, springdoc-openapi, генерация в CI/CD), утверждено |
 | Синхронное межсервисное взаимодействие | REST (HTTP), утверждено |
 | Асинхронное межсервисное взаимодействие | RabbitMQ с Topic Exchange, утверждено |
 | Веб-фреймворк | Spring MVC, утверждено |
