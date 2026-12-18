@@ -31,6 +31,7 @@
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
+| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) с сохранением состояния запланированных операций в PostgreSQL ([0044](0044-spring-scheduler.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)); Spring Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token ([0039](0039-oauth2-oidc-jwt.md)) |
@@ -93,3 +94,4 @@
 | 0041 | [Технологический стек — Spring AI для интеграции с LLM](0041-spring-ai-integration.md) | Архитектура | Принято |
 | 0042 | [Предметная модель — файловые вложения задач и целей](0042-task-goal-file-attachments.md) | Продукт | Принято |
 | 0043 | [Архитектура — S3, PostgreSQL и управление вложениями в Works](0043-s3-attachment-storage.md) | Архитектура | Принято |
+| 0044 | [Технологический стек — Spring Scheduler и PostgreSQL для фоновых операций](0044-spring-scheduler.md) | Архитектура | Принято |

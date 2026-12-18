@@ -17,6 +17,7 @@
 | Асинхронное межсервисное взаимодействие | RabbitMQ с Topic Exchange, утверждено |
 | Веб-фреймворк | Spring MVC, утверждено |
 | Модель конкурентности | Virtual Threads — основной механизм обработки запросов и блокирующего I/O; Kotlin Coroutines — выборочно, утверждено |
+| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) + PostgreSQL, утверждено |
 | Frontend | React + TypeScript, Vite, SPA и Package by Feature, утверждено |
 | Мобильный веб | Адаптивный интерфейс / PWA |
 | AI | Spring AI, утверждено; версия уточняется |

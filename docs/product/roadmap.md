@@ -17,6 +17,7 @@
 - Разграничение пользовательских данных.
 - Начальный REST API и RabbitMQ для асинхронного обмена событиями.
 - Transactional Outbox для публикации событий и идемпотентная обработка у получателей.
+- Spring Scheduler и сохранение состояния запланированных операций в PostgreSQL.
 - Базовый frontend: React, TypeScript, Vite и SPA с организацией кода Package by Feature.
 - Docker Compose и CI.
 
