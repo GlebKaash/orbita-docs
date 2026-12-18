@@ -37,6 +37,7 @@
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Инфраструктура развёртывания | Docker, Docker Compose, Nginx, отдельные контейнеры микросервисов и инфраструктуры на одном физическом сервере ([0047](0047-docker-compose-nginx.md)) |
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
+| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; применяются по необходимости ([0049](0049-observability-stack.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)); Spring Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token ([0039](0039-oauth2-oidc-jwt.md)) |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
@@ -103,3 +104,4 @@
 | 0046 | [Технологический стек — тестирование backend](0046-backend-testing-stack.md) | Архитектура | Принято |
 | 0047 | [Инфраструктура — Docker, Docker Compose и Nginx](0047-docker-compose-nginx.md) | Архитектура | Принято |
 | 0048 | [Инфраструктура — CI/CD с GitHub Actions и GHCR](0048-github-actions-ghcr.md) | Архитектура | Принято |
+| 0049 | [Технологический стек — наблюдаемость](0049-observability-stack.md) | Архитектура | Принято |

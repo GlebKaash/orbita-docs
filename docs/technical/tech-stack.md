@@ -28,7 +28,7 @@
 | Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
 | Reverse proxy и раздача frontend | Nginx, утверждено |
 | CI/CD и реестр контейнеров | GitHub Actions + GitHub Container Registry (GHCR) в пределах бесплатного использования, утверждено |
-| Наблюдаемость | Actuator, Micrometer, OpenTelemetry |
+| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback, утверждено; применяются по необходимости ([решение 0049](../decisions/0049-observability-stack.md)) |
 
 ### Обоснование
 
