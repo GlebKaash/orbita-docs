@@ -13,7 +13,7 @@
 - Архитектура из семи микросервисов и доменная модель.
 - Kotlin/JVM, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; выборочное применение Kotlin Coroutines.
 - PostgreSQL, Spring Data JPA + Hibernate и миграции через Liquibase.
-- Аутентификация посредством собственного Identity на Spring Security.
+- Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
 - Разграничение пользовательских данных.
 - Начальный REST API и RabbitMQ для асинхронного обмена событиями.
 - Transactional Outbox для публикации событий и идемпотентная обработка у получателей.

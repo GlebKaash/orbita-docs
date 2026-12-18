@@ -31,7 +31,7 @@
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
-| Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)) |
+| Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)); Spring Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token ([0039](0039-oauth2-oidc-jwt.md)) |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
 | Мобильные клиенты | Публикация в App Store и Google Play исключена; отдельный частный клиент не утверждён ([0010](0010-private-deployment.md)) |
 | StreamShelf | Не входит в текущий обязательный объём |
@@ -86,3 +86,4 @@
 | 0036 | [Технологический стек — миграции через Liquibase](0036-liquibase-migrations.md) | Архитектура | Принято |
 | 0037 | [Технологический стек — RestClient и Spring HTTP Service Clients](0037-rest-http-service-clients.md) | Архитектура | Принято |
 | 0038 | [Технологический стек — собственный Identity на Spring Security](0038-identity-spring-security.md) | Архитектура | Принято |
+| 0039 | [Архитектура — аутентификация и авторизация через OAuth 2.0, OIDC и JWT](0039-oauth2-oidc-jwt.md) | Архитектура | Принято |

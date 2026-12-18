@@ -22,7 +22,7 @@
 | AI | Spring AI 2.0.x |
 | HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
 | S3 | Совместимый Java SDK |
-| Аутентификация и авторизация | Собственный Identity на Spring Security, утверждено |
+| Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
 | Тесты | JUnit, Testcontainers, MockWebServer/WireMock |
 | Контейнеры | Docker Compose |
 | CI/CD | GitHub Actions |
