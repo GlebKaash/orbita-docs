@@ -16,7 +16,6 @@
 | Асинхронность | Kotlin Coroutines |
 | Frontend | React + TypeScript |
 | Мобильный веб | Адаптивный интерфейс / PWA |
-| MCP | Kotlin MCP SDK или совместимая Spring-интеграция |
 | AI | Spring AI 2.0.x |
 | Внешние API | Spring HTTP Client / WebClient |
 | S3 | Совместимый Java SDK |
