@@ -24,7 +24,7 @@
 | HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
 | Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
 | Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
-| Тесты | JUnit, Testcontainers, MockWebServer/WireMock |
+| Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
 | Контейнеры | Docker Compose |
 | CI/CD | GitHub Actions |
 | Наблюдаемость | Actuator, Micrometer, OpenTelemetry |
@@ -40,5 +40,7 @@ PostgreSQL позволит показать работу с транзакци�
 Frontend утверждён как самостоятельное SPA на React и TypeScript со сборкой через Vite. Исходный код организуется по функциональным областям (Package by Feature). См. [решение 0040](../decisions/0040-frontend-stack-and-spa.md).
 
 Spring AI утверждён для взаимодействия с LLM в микросервисе AI. Подробнее: [AI](ai.md) и [решение 0041](../decisions/0041-spring-ai-integration.md).
+
+Для тестирования backend JUnit Jupiter используется как основной тестовый фреймворк. В зависимости от задачи применяются MockK (имитация зависимостей), Testcontainers (интеграционные тесты с реальными инфраструктурными компонентами), WireMock (имитация HTTP API) и Spring Boot Test (тестирование компонентов Spring и их взаимодействия). Дополнительные библиотеки подключаются там, где необходимы; см. [решение 0046](../decisions/0046-backend-testing-stack.md).
 
 Kotlin Multiplatform и Compose можно добавить при разработке отдельного клиента после стабилизации backend.
