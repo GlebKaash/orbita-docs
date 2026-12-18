@@ -11,7 +11,7 @@
 Работы:
 
 - Архитектура из семи микросервисов и доменная модель.
-- Kotlin/JVM, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; выборочное применение Kotlin Coroutines.
+- Kotlin/JVM на JDK 25 LTS, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; Gradle Version Catalog и BOM; выборочное применение Kotlin Coroutines.
 - PostgreSQL, Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
 - Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
 - Разграничение пользовательских данных.

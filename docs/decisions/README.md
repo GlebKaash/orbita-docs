@@ -27,7 +27,7 @@
 | Внутренняя архитектура | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для семи сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
-| Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)) |
+| Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)); JDK 25 LTS, Gradle Version Catalog и BOM, актуальные стабильные совместимые версии ([0050](0050-jdk-and-dependency-management.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
 | Тестирование backend | JUnit Jupiter как основной фреймворк, MockK, Testcontainers, WireMock и Spring Boot Test по назначению ([0046](0046-backend-testing-stack.md)) |
@@ -105,3 +105,4 @@
 | 0047 | [Инфраструктура — Docker, Docker Compose и Nginx](0047-docker-compose-nginx.md) | Архитектура | Принято |
 | 0048 | [Инфраструктура — CI/CD с GitHub Actions и GHCR](0048-github-actions-ghcr.md) | Архитектура | Принято |
 | 0049 | [Технологический стек — наблюдаемость](0049-observability-stack.md) | Архитектура | Принято |
+| 0050 | [Технологический стек — JDK 25 LTS и управление зависимостями](0050-jdk-and-dependency-management.md) | Архитектура | Принято |
