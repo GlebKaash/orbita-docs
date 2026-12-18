@@ -8,7 +8,7 @@
 |---|---|
 | Язык backend | Kotlin/JVM, утверждено |
 | Фреймворк | Spring Boot, утверждено; версия уточняется |
-| Система сборки | Gradle Kotlin DSL, утверждено |
+| Система сборки backend | Gradle Kotlin DSL, утверждено |
 | Основная БД | PostgreSQL, утверждено: один экземпляр, отдельная БД на каждый сервис |
 | ORM и доступ к данным | Spring Data JPA + Hibernate, утверждено |
 | Миграции | Liquibase, утверждено |
@@ -17,7 +17,7 @@
 | Асинхронное межсервисное взаимодействие | RabbitMQ с Topic Exchange, утверждено |
 | Веб-фреймворк | Spring MVC, утверждено |
 | Модель конкурентности | Virtual Threads — основной механизм обработки запросов и блокирующего I/O; Kotlin Coroutines — выборочно, утверждено |
-| Frontend | React + TypeScript |
+| Frontend | React + TypeScript, Vite, SPA и Package by Feature, утверждено |
 | Мобильный веб | Адаптивный интерфейс / PWA |
 | AI | Spring AI 2.0.x |
 | HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
@@ -36,7 +36,7 @@ PostgreSQL позволит показать работу с транзакци�
 
 Для обработки HTTP-запросов и блокирующего I/O применяется Spring MVC с Virtual Threads. Kotlin Coroutines используются выборочно, когда оправданы структурированная конкурентность, параллельное выполнение независимых операций или неблокирующие API. Блокирующие операции не требуют дополнительной обёртки в корутины; при их сочетании с императивными транзакциями необходимо сохранять транзакционный контекст. См. [решение 0034](../decisions/0034-backend-concurrency-model.md). Для исходящих REST-запросов используются RestClient и декларативные интерфейсы Spring HTTP Service Clients поверх него. См. [решение 0037](../decisions/0037-rest-http-service-clients.md).
 
-React + TypeScript позволит не превращать разработку web frontend в дополнительную исследовательскую задачу по Kotlin/JS.
+Frontend утверждён как самостоятельное SPA на React и TypeScript со сборкой через Vite. Исходный код организуется по функциональным областям (Package by Feature). См. [решение 0040](../decisions/0040-frontend-stack-and-spa.md).
 
 Spring AI рассматривается как основная интеграция с LLM, поскольку приложение уже использует Spring Boot.
 

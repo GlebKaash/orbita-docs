@@ -25,6 +25,7 @@
 | Моделирование бизнес-логики | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
 | Внутренняя архитектура | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для семи сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
@@ -87,3 +88,4 @@
 | 0037 | [Технологический стек — RestClient и Spring HTTP Service Clients](0037-rest-http-service-clients.md) | Архитектура | Принято |
 | 0038 | [Технологический стек — собственный Identity на Spring Security](0038-identity-spring-security.md) | Архитектура | Принято |
 | 0039 | [Архитектура — аутентификация и авторизация через OAuth 2.0, OIDC и JWT](0039-oauth2-oidc-jwt.md) | Архитектура | Принято |
+| 0040 | [Технологический стек — frontend на React, TypeScript и Vite (SPA)](0040-frontend-stack-and-spa.md) | Архитектура | Принято |
