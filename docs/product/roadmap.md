@@ -11,7 +11,7 @@
 Работы:
 
 - Архитектура из семи микросервисов и доменная модель.
-- Kotlin/JVM, Spring Boot и Gradle Kotlin DSL.
+- Kotlin/JVM, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; выборочное применение Kotlin Coroutines.
 - PostgreSQL и миграции.
 - Аутентификация.
 - Разграничение пользовательских данных.
