@@ -12,7 +12,7 @@
 
 - Архитектура из семи микросервисов и доменная модель.
 - Kotlin/JVM, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; выборочное применение Kotlin Coroutines.
-- PostgreSQL и миграции.
+- PostgreSQL, Spring Data JPA + Hibernate и миграции.
 - Аутентификация.
 - Разграничение пользовательских данных.
 - Начальный REST API и RabbitMQ для асинхронного обмена событиями.
