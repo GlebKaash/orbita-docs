@@ -9,7 +9,7 @@
 | Раздел | Содержание |
 |---|---|
 | [Vision](docs/product/vision.md) | Концепция и функциональные направления продукта. |
-| [Roadmap](docs/product/roadmap.md) | Предварительный план развития. |
+| [Roadmap](docs/product/roadmap.md) | Согласованная последовательность разработки и контрольные точки MVP и плана-максимума. |
 | [Open questions](docs/product/open-questions.md) | Нерешённые вопросы проектирования. |
 | [System design](docs/technical/system-design.md) | Оглавление технической документации. |
 | [Decisions](docs/decisions/README.md) | История изменений и текущие решения. |
