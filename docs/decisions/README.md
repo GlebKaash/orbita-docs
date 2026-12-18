@@ -25,6 +25,7 @@
 | Моделирование бизнес-логики | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
 | Внутренняя архитектура | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для семи сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)) |
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
@@ -77,3 +78,4 @@
 | 0030 | [Архитектура — Hexagonal Architecture во всех микросервисах](0030-hexagonal-architecture.md) | Архитектура | Принято |
 | 0031 | [Архитектура — организация кода по функциональным областям](0031-package-by-feature.md) | Архитектура | Принято |
 | 0032 | [Архитектура — Monorepo для исходного кода ORBITA](0032-source-monorepo.md) | Архитектура | Принято |
+| 0033 | [Технологический стек — Kotlin/JVM, Spring Boot и Gradle Kotlin DSL](0033-backend-core-stack.md) | Архитектура | Принято |
