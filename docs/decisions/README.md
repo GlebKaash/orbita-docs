@@ -21,7 +21,8 @@
 | Dashboard | Обзор и Kanban (категориальная и статусная доски), сохраняемые конфигурации категорий ([0013](0013-product-domain-refinement.md), уточняет [0008](0008-customizable-dashboard.md)) |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
-| Архитектура | Семь микросервисов: Identity, Works, Integrations, Gamification, Analytics, AI, Notification. Разделение физических хранилищ и детали взаимодействия открыты ([0023](0023-service-decomposition.md), [0012](0012-microservices.md)) |
+| Архитектура | Семь микросервисов: Identity, Works, Integrations, Gamification, Analytics, AI, Notification. Детали взаимодействия и схемы данных открыты ([0023](0023-service-decomposition.md), [0012](0012-microservices.md)) |
+| Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)) |
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ; контракты и гарантии доставки открыты ([0024](0024-interservice-communication.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
@@ -66,3 +67,4 @@
 | 0023 | [Архитектура — декомпозиция микросервисов и их ответственность](0023-service-decomposition.md) | Архитектура / Продукт | Принято |
 | 0024 | [Архитектура — REST и RabbitMQ для межсервисного взаимодействия](0024-interservice-communication.md) | Архитектура | Принято |
 | 0025 | [Документация — правила тематических коммитов и фиксации решений](0025-documentation-decisions-policy.md) | Процесс / Редакционное изменение | Принято |
+| 0026 | [Архитектура — PostgreSQL и Database per Service](0026-database-per-service.md) | Архитектура | Принято |

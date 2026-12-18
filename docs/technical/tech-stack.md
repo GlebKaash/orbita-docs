@@ -9,7 +9,7 @@
 | Язык backend | Kotlin/JVM |
 | Фреймворк | Spring Boot 4.1 |
 | Система сборки | Gradle Kotlin DSL |
-| Основная БД | PostgreSQL |
+| Основная БД | PostgreSQL, утверждено: один экземпляр, отдельная БД на каждый сервис |
 | ORM | Spring Data JPA / Hibernate |
 | Миграции | Flyway |
 | API | REST + OpenAPI |
