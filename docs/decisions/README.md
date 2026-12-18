@@ -22,6 +22,7 @@
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
 | Архитектура | Семь микросервисов: Identity, Works, Integrations, Gamification, Analytics, AI, Notification. Детали взаимодействия и схемы данных открыты ([0023](0023-service-decomposition.md), [0012](0012-microservices.md)) |
+| Моделирование бизнес-логики | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)) |
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
@@ -70,3 +71,4 @@
 | 0026 | [Архитектура — PostgreSQL и Database per Service](0026-database-per-service.md) | Архитектура | Принято |
 | 0027 | [Архитектура — Transactional Outbox и идемпотентная обработка событий](0027-transactional-outbox.md) | Архитектура | Принято |
 | 0028 | [Архитектура — маршрутизация событий RabbitMQ через Topic Exchange](0028-rabbitmq-topic-exchange.md) | Архитектура | Принято |
+| 0029 | [Архитектура — подходы к моделированию бизнес-логики микросервисов](0029-domain-modeling-approaches.md) | Архитектура | Принято |
