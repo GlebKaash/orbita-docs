@@ -35,6 +35,7 @@
 | Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Планирование фоновых операций | Spring Scheduler (`@Scheduled`) с сохранением состояния запланированных операций в PostgreSQL ([0044](0044-spring-scheduler.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
+| Инфраструктура развёртывания | Docker, Docker Compose, Nginx, отдельные контейнеры микросервисов и инфраструктуры на одном физическом сервере ([0047](0047-docker-compose-nginx.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)); Spring Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token ([0039](0039-oauth2-oidc-jwt.md)) |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
@@ -99,3 +100,4 @@
 | 0044 | [Технологический стек — Spring Scheduler и PostgreSQL для фоновых операций](0044-spring-scheduler.md) | Архитектура | Принято |
 | 0045 | [Архитектура — REST API и OpenAPI по Code-first](0045-openapi-code-first.md) | Архитектура | Принято |
 | 0046 | [Технологический стек — тестирование backend](0046-backend-testing-stack.md) | Архитектура | Принято |
+| 0047 | [Инфраструктура — Docker, Docker Compose и Nginx](0047-docker-compose-nginx.md) | Архитектура | Принято |

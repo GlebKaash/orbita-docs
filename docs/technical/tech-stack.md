@@ -25,7 +25,8 @@
 | Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
 | Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
 | Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
-| Контейнеры | Docker Compose |
+| Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
+| Reverse proxy и раздача frontend | Nginx, утверждено |
 | CI/CD | GitHub Actions |
 | Наблюдаемость | Actuator, Micrometer, OpenTelemetry |
 
