@@ -17,7 +17,7 @@
 | Google Calendar | Обязательная интеграция MVP: импорт календарей и мероприятий, экспорт мероприятий; экспорт календарей открыт ([0003](0003-mvp-integrations.md)) |
 | Obsidian | Подключаемое хранилище знаний; включение в MVP обсуждается |
 | MCP | Вне MVP; возможное развитие без обязательства реализации ([0022](0022-mcp-deferred.md)) |
-| Встроенная LLM | BYOK, AI-powered features, расширяемый механизм сценариев; backend вычисляет метрики, LLM интерпретирует ([0004](0004-ai-powered-features.md)) |
+| Встроенная LLM | BYOK, AI-powered features, расширяемый механизм сценариев; backend вычисляет метрики, LLM интерпретирует ([0004](0004-ai-powered-features.md)); Spring AI ([0041](0041-spring-ai-integration.md)) |
 | Dashboard | Обзор и Kanban (категориальная и статусная доски), сохраняемые конфигурации категорий ([0013](0013-product-domain-refinement.md), уточняет [0008](0008-customizable-dashboard.md)) |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
@@ -89,3 +89,4 @@
 | 0038 | [Технологический стек — собственный Identity на Spring Security](0038-identity-spring-security.md) | Архитектура | Принято |
 | 0039 | [Архитектура — аутентификация и авторизация через OAuth 2.0, OIDC и JWT](0039-oauth2-oidc-jwt.md) | Архитектура | Принято |
 | 0040 | [Технологический стек — frontend на React, TypeScript и Vite (SPA)](0040-frontend-stack-and-spa.md) | Архитектура | Принято |
+| 0041 | [Технологический стек — Spring AI для интеграции с LLM](0041-spring-ai-integration.md) | Архитектура | Принято |

@@ -19,7 +19,7 @@
 | Модель конкурентности | Virtual Threads — основной механизм обработки запросов и блокирующего I/O; Kotlin Coroutines — выборочно, утверждено |
 | Frontend | React + TypeScript, Vite, SPA и Package by Feature, утверждено |
 | Мобильный веб | Адаптивный интерфейс / PWA |
-| AI | Spring AI 2.0.x |
+| AI | Spring AI, утверждено; версия уточняется |
 | HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
 | S3 | Совместимый Java SDK |
 | Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
@@ -38,6 +38,6 @@ PostgreSQL позволит показать работу с транзакци�
 
 Frontend утверждён как самостоятельное SPA на React и TypeScript со сборкой через Vite. Исходный код организуется по функциональным областям (Package by Feature). См. [решение 0040](../decisions/0040-frontend-stack-and-spa.md).
 
-Spring AI рассматривается как основная интеграция с LLM, поскольку приложение уже использует Spring Boot.
+Spring AI утверждён для взаимодействия с LLM в микросервисе AI. Подробнее: [AI](ai.md) и [решение 0041](../decisions/0041-spring-ai-integration.md).
 
 Kotlin Multiplatform и Compose можно добавить при разработке отдельного клиента после стабилизации backend.
