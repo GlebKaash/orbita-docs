@@ -20,7 +20,7 @@
 | Frontend | React + TypeScript |
 | Мобильный веб | Адаптивный интерфейс / PWA |
 | AI | Spring AI 2.0.x |
-| Внешние API | Spring HTTP Client / WebClient |
+| HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
 | S3 | Совместимый Java SDK |
 | Авторизация | Spring Security |
 | Тесты | JUnit, Testcontainers, MockWebServer/WireMock |
@@ -34,7 +34,7 @@ Kotlin/JVM, Spring Boot и Gradle Kotlin DSL утверждены для backend
 
 PostgreSQL позволит показать работу с транзакциями, индексами, сложными запросами и оптимизацией. Spring Data JPA + Hibernate утверждены как основная технология доступа к данным в микросервисах; реализации доступа к данным относятся к инфраструктурным адаптерам согласно Hexagonal Architecture. См. [решение 0035](../decisions/0035-persistence-jpa-hibernate.md). Изменения схем данных управляются Liquibase в рамках собственной БД каждого микросервиса. См. [решение 0036](../decisions/0036-liquibase-migrations.md).
 
-Для обработки HTTP-запросов и блокирующего I/O применяется Spring MVC с Virtual Threads. Kotlin Coroutines используются выборочно, когда оправданы структурированная конкурентность, параллельное выполнение независимых операций или неблокирующие API. Блокирующие операции не требуют дополнительной обёртки в корутины; при их сочетании с императивными транзакциями необходимо сохранять транзакционный контекст. См. [решение 0034](../decisions/0034-backend-concurrency-model.md).
+Для обработки HTTP-запросов и блокирующего I/O применяется Spring MVC с Virtual Threads. Kotlin Coroutines используются выборочно, когда оправданы структурированная конкурентность, параллельное выполнение независимых операций или неблокирующие API. Блокирующие операции не требуют дополнительной обёртки в корутины; при их сочетании с императивными транзакциями необходимо сохранять транзакционный контекст. См. [решение 0034](../decisions/0034-backend-concurrency-model.md). Для исходящих REST-запросов используются RestClient и декларативные интерфейсы Spring HTTP Service Clients поверх него. См. [решение 0037](../decisions/0037-rest-http-service-clients.md).
 
 React + TypeScript позволит не превращать разработку web frontend в дополнительную исследовательскую задачу по Kotlin/JS.
 

@@ -28,7 +28,7 @@
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
 | Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
-| Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
+| Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
@@ -83,3 +83,4 @@
 | 0034 | [Технологический стек — Spring MVC, Virtual Threads и Kotlin Coroutines](0034-backend-concurrency-model.md) | Архитектура | Принято |
 | 0035 | [Технологический стек — Spring Data JPA и Hibernate](0035-persistence-jpa-hibernate.md) | Архитектура | Принято |
 | 0036 | [Технологический стек — миграции через Liquibase](0036-liquibase-migrations.md) | Архитектура | Принято |
+| 0037 | [Технологический стек — RestClient и Spring HTTP Service Clients](0037-rest-http-service-clients.md) | Архитектура | Принято |
