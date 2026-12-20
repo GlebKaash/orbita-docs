@@ -43,7 +43,7 @@
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Инфраструктура развёртывания | Docker, Docker Compose, Nginx, контейнер монолитного backend и инфраструктура в MVP, отдельные контейнеры микросервисов в плане-максимуме ([0047](0047-docker-compose-nginx.md)) |
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
-| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; применяются по необходимости ([0049](0049-observability-stack.md)) |
+| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; полный стек в MVP и плане-максимуме, дополнительные метрики по необходимости ([0066](0066-mvp-observability-stack.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
 | Аутентификация и авторизация | MVP: Identity на Spring Security, JWT Access Token, Refresh Token и PasswordEncoder ([0064](0064-monolith-spring-security-jwt.md)); план-максимум: Spring Authorization Server, OAuth 2.0 и OpenID Connect ([0039](0039-oauth2-oidc-jwt.md)); OAuth 2.0 внешних интеграций независим от внутреннего механизма |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
@@ -127,3 +127,4 @@
 | 0063 | [Архитектура MVP — PostgreSQL с отдельными схемами модулей](0063-monolith-database-schemas.md) | Архитектура | Принято |
 | 0064 | [Безопасность MVP — Spring Security и JWT](0064-monolith-spring-security-jwt.md) | Архитектура | Принято |
 | 0065 | [Архитектура MVP — периодические фоновые операции через Spring Scheduler](0065-mvp-spring-scheduler.md) | Архитектура | Принято |
+| 0066 | [Наблюдаемость MVP — полный стек метрик, логирования и трассировки](0066-mvp-observability-stack.md) | Архитектура | Принято |

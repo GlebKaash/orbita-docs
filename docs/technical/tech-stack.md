@@ -31,7 +31,7 @@
 | Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
 | Reverse proxy и раздача frontend | Nginx, утверждено |
 | CI/CD и реестр контейнеров | GitHub Actions + GitHub Container Registry (GHCR) в пределах бесплатного использования, утверждено |
-| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback, утверждено; применяются по необходимости ([решение 0049](../decisions/0049-observability-stack.md)) |
+| Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; весь стек утверждён для MVP и плана-максимума ([решение 0066](../decisions/0066-mvp-observability-stack.md)) |
 
 MVP реализуется как модульный монолит на Gradle Multi-Project Build. Решения по межсервисному взаимодействию относятся к плану-максимуму; см. [решение 0057](../decisions/0057-monolith-mvp-microservices-max.md).
 
