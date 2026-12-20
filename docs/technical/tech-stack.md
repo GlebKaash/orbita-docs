@@ -9,7 +9,7 @@
 | Язык backend | Kotlin/JVM, утверждено |
 | JDK | 25 LTS, утверждено |
 | Фреймворк | Spring Boot, утверждено; версия уточняется |
-| Система сборки backend | Gradle Kotlin DSL, утверждено |
+| Система сборки backend | Gradle Kotlin DSL; Gradle Multi-Project Build для модульного монолита MVP, утверждено ([решение 0058](../decisions/0058-gradle-multi-project-monolith.md)) |
 | Управление backend-зависимостями | Gradle Version Catalog (`gradle/libs.versions.toml`) и BOM, утверждено |
 | Основная БД | PostgreSQL, утверждено; организация БД MVP уточняется; в плане-максимуме — Database per Service в одном экземпляре PostgreSQL |
 | ORM и доступ к данным | Spring Data JPA + Hibernate, утверждено |
@@ -32,7 +32,7 @@
 | CI/CD и реестр контейнеров | GitHub Actions + GitHub Container Registry (GHCR) в пределах бесплатного использования, утверждено |
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback, утверждено; применяются по необходимости ([решение 0049](../decisions/0049-observability-stack.md)) |
 
-MVP реализуется как монолитный backend. Решения по межсервисному взаимодействию относятся к плану-максимуму; см. [решение 0057](../decisions/0057-monolith-mvp-microservices-max.md).
+MVP реализуется как модульный монолит на Gradle Multi-Project Build. Решения по межсервисному взаимодействию относятся к плану-максимуму; см. [решение 0057](../decisions/0057-monolith-mvp-microservices-max.md).
 
 ### Обоснование
 

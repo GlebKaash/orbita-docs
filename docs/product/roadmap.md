@@ -14,7 +14,7 @@ Frontend разрабатывается вместе с соответствую
 
 Работы:
 
-- Монолитный backend Spring Boot и доменная модель; проектирование внутренней структуры с учётом будущего выделения сервисов.
+- Модульный монолит Spring Boot на Gradle Multi-Project Build: семь предметных подпроектов и запускаемый подпроект `app`; доменная модель и проектирование внутренней структуры с учётом будущего выделения сервисов.
 - Kotlin/JVM на JDK 25 LTS, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; Gradle Version Catalog и BOM; выборочное применение Kotlin Coroutines.
 - PostgreSQL, Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
 - Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
