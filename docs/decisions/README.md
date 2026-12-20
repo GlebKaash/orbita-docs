@@ -34,7 +34,7 @@
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)); JDK 25 LTS, Gradle Version Catalog и BOM, актуальные стабильные совместимые версии ([0050](0050-jdk-and-dependency-management.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
-| Хранение данных | PostgreSQL; организация БД MVP уточняется; в плане-максимуме один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
+| Хранение данных | PostgreSQL; MVP — одна БД, отдельные схемы и владение таблицами модулей ([0063](0063-monolith-database-schemas.md)); план-максимум — один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
 | Тестирование backend | JUnit Jupiter как основной фреймворк, MockK, Testcontainers, WireMock и Spring Boot Test по назначению ([0046](0046-backend-testing-stack.md)) |
 | Контракты REST API | OpenAPI, Code-first, springdoc-openapi, автоматическая генерация в CI/CD ([0045](0045-openapi-code-first.md)) |
 | Взаимодействие модулей MVP | Прямые вызовы через публичные интерфейсы и Spring Application Events, асинхронность выборочно ([0062](0062-monolith-module-communication.md)) |
@@ -124,3 +124,4 @@
 | 0060 | [Архитектура MVP — моделирование бизнес-логики](0060-monolith-domain-modeling.md) | Архитектура | Принято |
 | 0061 | [Архитектура MVP — Package by Feature](0061-monolith-package-by-feature.md) | Архитектура | Принято |
 | 0062 | [Архитектура MVP — прямые вызовы и Spring Application Events](0062-monolith-module-communication.md) | Архитектура | Принято |
+| 0063 | [Архитектура MVP — PostgreSQL с отдельными схемами модулей](0063-monolith-database-schemas.md) | Архитектура | Принято |
