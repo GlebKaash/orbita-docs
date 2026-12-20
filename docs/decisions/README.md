@@ -23,7 +23,7 @@
 | MCP | Опциональное направление плана-максимума без обязательства реализации ([0053](0053-post-mvp-features.md), [0022](0022-mcp-deferred.md)) |
 | Встроенная LLM | BYOK, AI-powered features, расширяемый механизм сценариев; backend вычисляет метрики, LLM интерпретирует ([0004](0004-ai-powered-features.md)); Spring AI ([0041](0041-spring-ai-integration.md)) |
 | AI-чат | Опциональное направление плана-максимума ([0053](0053-post-mvp-features.md)) |
-| Dashboard | Обзор и Kanban (категориальная и статусная доски), сохраняемые конфигурации категорий ([0013](0013-product-domain-refinement.md), уточняет [0008](0008-customizable-dashboard.md)) |
+| Орбита | Dashboard, список и Kanban в MVP; профили категориальной доски, ручная очистка выполненных карточек; «Моё пространство» с виджетами в плане-максимуме ([0076](0076-orbita-workspace-specification.md)) |
 | Календарь | Собственные мероприятия и задачи по запланированным датам в Works; импорт внешних мероприятий через Integrations ([0052](0052-calendar-events.md)); задача относится к нулю или одному мероприятию, связь не меняет дату планирования ([0055](0055-calendar-task-cardinality.md)) |
 | Pomodoro | MVP: отдельная страница с входом через угловое меню, глобально доступный таймер и дополнительные оконные режимы, настройки интервалов и звука, опциональная связь с задачей, история в Works/PostgreSQL, статистика Analytics и AI ([0073](0073-pomodoro-focus-sessions.md)); синхронизация и игровые механики проектируются отдельно |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
@@ -34,7 +34,7 @@
 | Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
 | Навигация и интерфейсы | MVP — семь страниц Sidebar, отдельная страница Pomodoro и интерфейс аутентификации, меню аккаунта с попапами аккаунта и настроек, угловое меню с созданием задачи, Pomodoro и уведомлениями; план-максимум — база знаний и Bottom Sheet голосового ввода ([0074](0074-navigation-and-interface-layout.md)) |
-| Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
+| Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)); начальный набор иконок Lucide ([0076](0076-orbita-workspace-specification.md)) |
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)); JDK 25 LTS, Gradle Version Catalog и BOM, актуальные стабильные совместимые версии ([0050](0050-jdk-and-dependency-management.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
 | Хранение данных | PostgreSQL; MVP — одна БД, отдельные схемы и владение таблицами модулей ([0063](0063-monolith-database-schemas.md)); план-максимум — один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
@@ -140,3 +140,4 @@
 | 0073 | [Pomodoro MVP — фокус-сессии, таймер и аналитика](0073-pomodoro-focus-sessions.md) | Продукт / Архитектура | Принято |
 | 0074 | [Веб-интерфейс — навигация, аккаунт, угловое меню и форматы экранов](0074-navigation-and-interface-layout.md) | Продукт / Интерфейс | Принято |
 | 0075 | [Предметная модель — состояние задачи «В работе» и финальная сверка сущностей](0075-task-in-work-terminology.md) | Продукт / Редакционное изменение | Принято |
+| 0076 | [Орбита — спецификация Dashboard, списка и Kanban](0076-orbita-workspace-specification.md) | Продукт / Интерфейс | Принято |
