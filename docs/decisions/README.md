@@ -37,6 +37,7 @@
 | Хранение данных | PostgreSQL; организация БД MVP уточняется; в плане-максимуме один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
 | Тестирование backend | JUnit Jupiter как основной фреймворк, MockK, Testcontainers, WireMock и Spring Boot Test по назначению ([0046](0046-backend-testing-stack.md)) |
 | Контракты REST API | OpenAPI, Code-first, springdoc-openapi, автоматическая генерация в CI/CD ([0045](0045-openapi-code-first.md)) |
+| Взаимодействие модулей MVP | Прямые вызовы через публичные интерфейсы и Spring Application Events, асинхронность выборочно ([0062](0062-monolith-module-communication.md)) |
 | Межсервисное взаимодействие (план-максимум) | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
 | Планирование фоновых операций | Spring Scheduler (`@Scheduled`) для периодических проверок; PostgreSQL хранит прикладное состояние ожидающих операций ([0044](0044-spring-scheduler.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
@@ -122,3 +123,4 @@
 | 0059 | [Архитектура MVP — Hexagonal Architecture в модулях монолита](0059-hexagonal-monolith.md) | Архитектура | Принято |
 | 0060 | [Архитектура MVP — моделирование бизнес-логики](0060-monolith-domain-modeling.md) | Архитектура | Принято |
 | 0061 | [Архитектура MVP — Package by Feature](0061-monolith-package-by-feature.md) | Архитектура | Принято |
+| 0062 | [Архитектура MVP — прямые вызовы и Spring Application Events](0062-monolith-module-communication.md) | Архитектура | Принято |

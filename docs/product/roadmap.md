@@ -19,7 +19,7 @@ Frontend разрабатывается вместе с соответствую
 - PostgreSQL, Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
 - Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
 - Разграничение пользовательских данных.
-- Начальный REST API, генерация OpenAPI по Code-first через springdoc-openapi в CI/CD.
+- Начальный REST API, генерация OpenAPI по Code-first через springdoc-openapi в CI/CD; взаимодействие модулей через публичные интерфейсы и Spring Application Events с выборочной асинхронной обработкой.
 - Периодические фоновые проверки посредством Spring Scheduler; проектирование обработки отложенных операций.
 - Frontend: базовый каркас SPA на React и TypeScript с Vite, Package by Feature, навигацией и интерфейсом аутентификации.
 - Docker, Docker Compose, Nginx; CI/CD через GitHub Actions и GHCR в пределах бесплатного использования, с первоначальным ручным запуском развёртывания.

@@ -15,6 +15,7 @@
 | ORM и доступ к данным | Spring Data JPA + Hibernate, утверждено |
 | Миграции | Liquibase, утверждено |
 | API | REST + OpenAPI (Code-first, springdoc-openapi, генерация в CI/CD), утверждено |
+| Взаимодействие модулей MVP | Прямые вызовы через публичные интерфейсы и Spring Application Events; асинхронность выборочно, утверждено ([решение 0062](../decisions/0062-monolith-module-communication.md)) |
 | Синхронное межсервисное взаимодействие (план-максимум) | REST (HTTP), утверждено |
 | Асинхронное межсервисное взаимодействие (план-максимум) | RabbitMQ с Topic Exchange, утверждено |
 | Веб-фреймворк | Spring MVC, утверждено |
