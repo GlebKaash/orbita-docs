@@ -28,7 +28,7 @@
 | Система «орбит» | Концепция не утверждена |
 | Архитектура | MVP — модульный монолит на Gradle Multi-Project ([0058](0058-gradle-multi-project-monolith.md)); план-максимум — семь микросервисов Identity, Works, Integrations, Gamification, Analytics, AI, Notification ([0057](0057-monolith-mvp-microservices-max.md), [0023](0023-service-decomposition.md)) |
 | Моделирование бизнес-логики модулей MVP и будущих микросервисов ([0060](0060-monolith-domain-modeling.md)) | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
-| Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) в семи предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md)) |
+| Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) и Package by Feature в семи предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md), [0061](0061-monolith-package-by-feature.md)) |
 | Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
@@ -121,3 +121,4 @@
 | 0058 | [Архитектура MVP — модульный монолит на Gradle Multi-Project](0058-gradle-multi-project-monolith.md) | Архитектура | Принято |
 | 0059 | [Архитектура MVP — Hexagonal Architecture в модулях монолита](0059-hexagonal-monolith.md) | Архитектура | Принято |
 | 0060 | [Архитектура MVP — моделирование бизнес-логики](0060-monolith-domain-modeling.md) | Архитектура | Принято |
+| 0061 | [Архитектура MVP — Package by Feature](0061-monolith-package-by-feature.md) | Архитектура | Принято |
