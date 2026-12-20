@@ -26,7 +26,7 @@
 | AI | Spring AI, утверждено; версия уточняется |
 | HTTP-клиенты (внешние API и межсервисные вызовы в плане-максимуме) | RestClient + Spring HTTP Service Clients, утверждено |
 | Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
-| Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
+| Аутентификация и авторизация | MVP: Identity на Spring Security, JWT Access Token, Refresh Token, PasswordEncoder ([решение 0064](../decisions/0064-monolith-spring-security-jwt.md)); план-максимум: Spring Authorization Server, OAuth 2.0 и OpenID Connect, утверждено |
 | Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
 | Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
 | Reverse proxy и раздача frontend | Nginx, утверждено |

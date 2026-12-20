@@ -17,7 +17,7 @@ Frontend разрабатывается вместе с соответствую
 - Модульный монолит Spring Boot на Gradle Multi-Project Build: семь предметных подпроектов с Hexagonal Architecture и Package by Feature и запускаемый подпроект `app`; доменная модель и проектирование внутренней структуры с учётом будущего выделения сервисов.
 - Kotlin/JVM на JDK 25 LTS, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; Gradle Version Catalog и BOM; выборочное применение Kotlin Coroutines.
 - PostgreSQL (одна БД с отдельными схемами модулей и владением собственными таблицами), Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
-- Аутентификация посредством собственного Identity на Spring Security и Spring Authorization Server (OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token).
+- Аутентификация посредством собственного Identity на Spring Security: JWT Access Token, Refresh Token и хеширование паролей через PasswordEncoder.
 - Разграничение пользовательских данных.
 - Начальный REST API, генерация OpenAPI по Code-first через springdoc-openapi в CI/CD; взаимодействие модулей через публичные интерфейсы и Spring Application Events с выборочной асинхронной обработкой.
 - Периодические фоновые проверки посредством Spring Scheduler; проектирование обработки отложенных операций.
@@ -108,7 +108,7 @@ Frontend разрабатывается вместе с соответствую
 
 ## Путь к плану-максимуму
 
-Архитектурная задача — переход от монолитного backend к семи микросервисам, с Database per Service, REST, RabbitMQ Topic Exchange, Transactional Outbox и независимым развёртыванием. Порядок выделения сервисов относительно этапов 09–12 уточняется отдельно; состав функциональных этапов сохраняется.
+Архитектурная задача — переход от монолитного backend к семи микросервисам, с Database per Service, REST, RabbitMQ Topic Exchange, Transactional Outbox, Spring Authorization Server с OAuth 2.0/OIDC для внутренней аутентификации и авторизации, независимым развёртыванием. Порядок выделения сервисов относительно этапов 09–12 уточняется отдельно; состав функциональных этапов сохраняется.
 
 ## Этап 09. Расширение интеграций
 

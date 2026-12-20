@@ -45,7 +45,7 @@
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; применяются по необходимости ([0049](0049-observability-stack.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
-| Аутентификация и авторизация | Собственный Identity на Spring Security ([0038](0038-identity-spring-security.md)); Spring Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token ([0039](0039-oauth2-oidc-jwt.md)) |
+| Аутентификация и авторизация | MVP: Identity на Spring Security, JWT Access Token, Refresh Token и PasswordEncoder ([0064](0064-monolith-spring-security-jwt.md)); план-максимум: Spring Authorization Server, OAuth 2.0 и OpenID Connect ([0039](0039-oauth2-oidc-jwt.md)); OAuth 2.0 внешних интеграций независим от внутреннего механизма |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
 | Мобильные клиенты | Публикация в App Store и Google Play исключена; отдельный частный клиент не утверждён ([0010](0010-private-deployment.md)) |
 | StreamShelf | Не входит в текущий обязательный объём |
@@ -125,3 +125,4 @@
 | 0061 | [Архитектура MVP — Package by Feature](0061-monolith-package-by-feature.md) | Архитектура | Принято |
 | 0062 | [Архитектура MVP — прямые вызовы и Spring Application Events](0062-monolith-module-communication.md) | Архитектура | Принято |
 | 0063 | [Архитектура MVP — PostgreSQL с отдельными схемами модулей](0063-monolith-database-schemas.md) | Архитектура | Принято |
+| 0064 | [Безопасность MVP — Spring Security и JWT](0064-monolith-spring-security-jwt.md) | Архитектура | Принято |
