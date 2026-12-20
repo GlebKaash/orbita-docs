@@ -7,7 +7,7 @@
 | Область | Текущее решение |
 |---|---|
 | Название | **ORBITA**, латиницей |
-| Roadmap | 12 этапов, контрольные точки MVP и план-максимум, без календарных сроков; backend и frontend развиваются совместно, тестирование сопровождает все этапы ([0056](0056-roadmap-milestones.md), [0001](0001-roadmap-without-timeframes.md)) |
+| Roadmap | 12 функциональных этапов и переход к микросервисам после MVP, контрольные точки MVP и план-максимум, без календарных сроков; backend и frontend развиваются совместно, тестирование сопровождает все этапы ([0056](0056-roadmap-milestones.md), [0001](0001-roadmap-without-timeframes.md)) |
 | Собственные задачи | Три основных состояния, отдельные признаки просрочки, настраиваемый старт работы, пять приоритетов, повторения, связь с целью/этапом ([0014](0014-task-lifecycle.md), [0013](0013-product-domain-refinement.md)) |
 | Собственные цели | Три статуса, обязательные этапы и критерии, опциональная аттестация, равный вес каждой единицы работы, архивирование только при наличии задач и 100% выполнении, визуальные чекбоксы критериев, возврат с новой задачей ([0016](0016-goal-completion-constraints.md), [0015](0015-goal-lifecycle-and-progress.md)) |
 | Файловые вложения | В описании собственных задач и целей в MVP ([0042](0042-task-goal-file-attachments.md)); Works управляет метаданными в PostgreSQL, доступом и содержимым в S3-совместимом хранилище ([0043](0043-s3-attachment-storage.md)) |
@@ -26,20 +26,20 @@
 | Календарь | Собственные мероприятия и задачи по запланированным датам в Works; импорт внешних мероприятий через Integrations ([0052](0052-calendar-events.md)); задача относится к нулю или одному мероприятию, связь не меняет дату планирования ([0055](0055-calendar-task-cardinality.md)) |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
-| Архитектура | Семь микросервисов: Identity, Works, Integrations, Gamification, Analytics, AI, Notification. Детали взаимодействия и схемы данных открыты ([0023](0023-service-decomposition.md), [0012](0012-microservices.md)) |
-| Моделирование бизнес-логики | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
-| Внутренняя архитектура | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
-| Репозитории | Monorepo для семи сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Архитектура | MVP — монолитный backend; план-максимум — семь микросервисов Identity, Works, Integrations, Gamification, Analytics, AI, Notification ([0057](0057-monolith-mvp-microservices-max.md), [0023](0023-service-decomposition.md)) |
+| Моделирование бизнес-логики будущих микросервисов | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
+| Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
+| Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)); JDK 25 LTS, Gradle Version Catalog и BOM, актуальные стабильные совместимые версии ([0050](0050-jdk-and-dependency-management.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
-| Хранение данных | PostgreSQL, один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
+| Хранение данных | PostgreSQL; организация БД MVP уточняется; в плане-максимуме один экземпляр и отдельная БД на микросервис (Database per Service) ([0026](0026-database-per-service.md)); Spring Data JPA + Hibernate для доступа к данным ([0035](0035-persistence-jpa-hibernate.md)); Liquibase для миграций ([0036](0036-liquibase-migrations.md)) |
 | Тестирование backend | JUnit Jupiter как основной фреймворк, MockK, Testcontainers, WireMock и Spring Boot Test по назначению ([0046](0046-backend-testing-stack.md)) |
 | Контракты REST API | OpenAPI, Code-first, springdoc-openapi, автоматическая генерация в CI/CD ([0045](0045-openapi-code-first.md)) |
-| Межсервисное взаимодействие | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
-| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) с сохранением состояния запланированных операций в PostgreSQL ([0044](0044-spring-scheduler.md)) |
+| Межсервисное взаимодействие (план-максимум) | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
+| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) для периодических проверок; PostgreSQL хранит прикладное состояние ожидающих операций ([0044](0044-spring-scheduler.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
-| Инфраструктура развёртывания | Docker, Docker Compose, Nginx, отдельные контейнеры микросервисов и инфраструктуры на одном физическом сервере ([0047](0047-docker-compose-nginx.md)) |
+| Инфраструктура развёртывания | Docker, Docker Compose, Nginx, контейнер монолитного backend и инфраструктура в MVP, отдельные контейнеры микросервисов в плане-максимуме ([0047](0047-docker-compose-nginx.md)) |
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; применяются по необходимости ([0049](0049-observability-stack.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
@@ -116,3 +116,4 @@
 | 0054 | [Интеграции — Knowledge Profiles в плане-максимуме](0054-knowledge-profiles-scope.md) | Продукт / Планирование | Принято |
 | 0055 | [Календарь — кардинальность связи задачи с мероприятием](0055-calendar-task-cardinality.md) | Продукт / Планирование | Принято |
 | 0056 | [Roadmap — последовательность разработки и контрольные точки](0056-roadmap-milestones.md) | Планирование | Принято |
+| 0057 | [Архитектура — монолитный MVP и микросервисы в плане-максимуме](0057-monolith-mvp-microservices-max.md) | Архитектура / Планирование | Принято |

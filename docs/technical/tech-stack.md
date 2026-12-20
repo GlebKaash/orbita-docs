@@ -11,19 +11,19 @@
 | Фреймворк | Spring Boot, утверждено; версия уточняется |
 | Система сборки backend | Gradle Kotlin DSL, утверждено |
 | Управление backend-зависимостями | Gradle Version Catalog (`gradle/libs.versions.toml`) и BOM, утверждено |
-| Основная БД | PostgreSQL, утверждено: один экземпляр, отдельная БД на каждый сервис |
+| Основная БД | PostgreSQL, утверждено; организация БД MVP уточняется; в плане-максимуме — Database per Service в одном экземпляре PostgreSQL |
 | ORM и доступ к данным | Spring Data JPA + Hibernate, утверждено |
 | Миграции | Liquibase, утверждено |
 | API | REST + OpenAPI (Code-first, springdoc-openapi, генерация в CI/CD), утверждено |
-| Синхронное межсервисное взаимодействие | REST (HTTP), утверждено |
-| Асинхронное межсервисное взаимодействие | RabbitMQ с Topic Exchange, утверждено |
+| Синхронное межсервисное взаимодействие (план-максимум) | REST (HTTP), утверждено |
+| Асинхронное межсервисное взаимодействие (план-максимум) | RabbitMQ с Topic Exchange, утверждено |
 | Веб-фреймворк | Spring MVC, утверждено |
 | Модель конкурентности | Virtual Threads — основной механизм обработки запросов и блокирующего I/O; Kotlin Coroutines — выборочно, утверждено |
-| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) + PostgreSQL, утверждено |
+| Периодический запуск фоновых операций | Spring Scheduler (`@Scheduled`), утверждено; механизм обработки отложенных операций уточняется |
 | Frontend | React + TypeScript, Vite, SPA и Package by Feature, утверждено |
 | Мобильный веб | Адаптивный интерфейс / PWA |
 | AI | Spring AI, утверждено; версия уточняется |
-| HTTP-клиенты (межсервисные вызовы и внешние API) | RestClient + Spring HTTP Service Clients, утверждено |
+| HTTP-клиенты (внешние API и межсервисные вызовы в плане-максимуме) | RestClient + Spring HTTP Service Clients, утверждено |
 | Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
 | Аутентификация и авторизация | Собственный Identity на Spring Security + Spring Authorization Server; OAuth 2.0, OpenID Connect, JWT Access Token и Refresh Token, утверждено |
 | Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
@@ -32,17 +32,19 @@
 | CI/CD и реестр контейнеров | GitHub Actions + GitHub Container Registry (GHCR) в пределах бесплатного использования, утверждено |
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback, утверждено; применяются по необходимости ([решение 0049](../decisions/0049-observability-stack.md)) |
 
+MVP реализуется как монолитный backend. Решения по межсервисному взаимодействию относятся к плану-максимуму; см. [решение 0057](../decisions/0057-monolith-mvp-microservices-max.md).
+
 ### Обоснование
 
-Kotlin/JVM, Spring Boot и Gradle Kotlin DSL утверждены для backend всех семи микросервисов ([решение 0033](../decisions/0033-backend-core-stack.md)). Spring Boot предоставляет широкий набор возможностей для серверной части, включая безопасность, REST, конфигурацию и доступ к данным. Для всех микросервисов используется JDK 25 LTS. Версии и координаты backend-зависимостей и плагины централизованно описываются через Gradle Version Catalog (`gradle/libs.versions.toml`); для согласования версий связанных библиотек используются BOM (например, Spring Boot и Spring AI) там, где применимо. Последние совместимые стабильные версии Kotlin, Spring Boot, Gradle и других технологий определяются при создании проекта. См. [решение 0050](../decisions/0050-jdk-and-dependency-management.md).
+Kotlin/JVM, Spring Boot и Gradle Kotlin DSL утверждены для монолитного backend в MVP и микросервисов плана-максимума ([решение 0033](../decisions/0033-backend-core-stack.md)). Spring Boot предоставляет широкий набор возможностей для серверной части, включая безопасность, REST, конфигурацию и доступ к данным. Для backend используется JDK 25 LTS. Версии и координаты backend-зависимостей и плагины централизованно описываются через Gradle Version Catalog (`gradle/libs.versions.toml`); для согласования версий связанных библиотек используются BOM (например, Spring Boot и Spring AI) там, где применимо. Последние совместимые стабильные версии Kotlin, Spring Boot, Gradle и других технологий определяются при создании проекта. См. [решение 0050](../decisions/0050-jdk-and-dependency-management.md).
 
-PostgreSQL позволит показать работу с транзакциями, индексами, сложными запросами и оптимизацией. Spring Data JPA + Hibernate утверждены как основная технология доступа к данным в микросервисах; реализации доступа к данным относятся к инфраструктурным адаптерам согласно Hexagonal Architecture. См. [решение 0035](../decisions/0035-persistence-jpa-hibernate.md). Изменения схем данных управляются Liquibase в рамках собственной БД каждого микросервиса. См. [решение 0036](../decisions/0036-liquibase-migrations.md).
+PostgreSQL позволит показать работу с транзакциями, индексами, сложными запросами и оптимизацией. Spring Data JPA + Hibernate утверждены как основная технология доступа к данным; для микросервисов реализации доступа к данным относятся к инфраструктурным адаптерам согласно Hexagonal Architecture. См. [решение 0035](../decisions/0035-persistence-jpa-hibernate.md). Изменения схем данных управляются Liquibase; в плане-максимуме — в рамках собственной БД каждого микросервиса. См. [решение 0036](../decisions/0036-liquibase-migrations.md).
 
 Для обработки HTTP-запросов и блокирующего I/O применяется Spring MVC с Virtual Threads. Kotlin Coroutines используются выборочно, когда оправданы структурированная конкурентность, параллельное выполнение независимых операций или неблокирующие API. Блокирующие операции не требуют дополнительной обёртки в корутины; при их сочетании с императивными транзакциями необходимо сохранять транзакционный контекст. См. [решение 0034](../decisions/0034-backend-concurrency-model.md). Для исходящих REST-запросов используются RestClient и декларативные интерфейсы Spring HTTP Service Clients поверх него. См. [решение 0037](../decisions/0037-rest-http-service-clients.md).
 
 Frontend утверждён как самостоятельное SPA на React и TypeScript со сборкой через Vite. Исходный код организуется по функциональным областям (Package by Feature). См. [решение 0040](../decisions/0040-frontend-stack-and-spa.md).
 
-Spring AI утверждён для взаимодействия с LLM в микросервисе AI. Подробнее: [AI](ai.md) и [решение 0041](../decisions/0041-spring-ai-integration.md).
+Spring AI утверждён для взаимодействия с LLM в функциональной области AI (будущий микросервис). Подробнее: [AI](ai.md) и [решение 0041](../decisions/0041-spring-ai-integration.md).
 
 Для тестирования backend JUnit Jupiter используется как основной тестовый фреймворк. В зависимости от задачи применяются MockK (имитация зависимостей), Testcontainers (интеграционные тесты с реальными инфраструктурными компонентами), WireMock (имитация HTTP API) и Spring Boot Test (тестирование компонентов Spring и их взаимодействия). Дополнительные библиотеки подключаются там, где необходимы; см. [решение 0046](../decisions/0046-backend-testing-stack.md).
 
