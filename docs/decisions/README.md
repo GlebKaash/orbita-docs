@@ -25,6 +25,7 @@
 | AI-чат | Опциональное направление плана-максимума ([0053](0053-post-mvp-features.md)) |
 | Dashboard | Обзор и Kanban (категориальная и статусная доски), сохраняемые конфигурации категорий ([0013](0013-product-domain-refinement.md), уточняет [0008](0008-customizable-dashboard.md)) |
 | Календарь | Собственные мероприятия и задачи по запланированным датам в Works; импорт внешних мероприятий через Integrations ([0052](0052-calendar-events.md)); задача относится к нулю или одному мероприятию, связь не меняет дату планирования ([0055](0055-calendar-task-cardinality.md)) |
+| Pomodoro | MVP: глобально доступный таймер, оконные режимы, настройки интервалов и звука, опциональная связь с задачей, история в Works/PostgreSQL, статистика Analytics и AI ([0073](0073-pomodoro-focus-sessions.md)); синхронизация и игровые механики проектируются отдельно |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
 | Архитектура | MVP — модульный монолит на Gradle Multi-Project ([0058](0058-gradle-multi-project-monolith.md)); план-максимум — семь микросервисов Identity, Works, Integrations, Gamification, Analytics, AI, Notification ([0057](0057-monolith-mvp-microservices-max.md), [0023](0023-service-decomposition.md)) |
@@ -135,3 +136,4 @@
 | 0070 | [Pomodoro — открытые вопросы геймификации и синхронизации](0070-pomodoro-gamification-questions.md) | Редакционное изменение | Принято |
 | 0071 | [Создание задач — естественные даты и голосовой ввод](0071-natural-language-task-capture.md) | Продукт / Архитектура | Принято |
 | 0072 | [Файловые вложения MVP — Drag & Drop и React Dropzone](0072-attachment-upload-ui.md) | Продукт / Архитектура | Принято |
+| 0073 | [Pomodoro MVP — фокус-сессии, таймер и аналитика](0073-pomodoro-focus-sessions.md) | Продукт / Архитектура | Принято |
