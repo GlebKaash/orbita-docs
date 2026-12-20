@@ -39,7 +39,7 @@
 | Контракты REST API | OpenAPI, Code-first, springdoc-openapi, автоматическая генерация в CI/CD ([0045](0045-openapi-code-first.md)) |
 | Взаимодействие модулей MVP | Прямые вызовы через публичные интерфейсы и Spring Application Events, асинхронность выборочно ([0062](0062-monolith-module-communication.md)) |
 | Межсервисное взаимодействие (план-максимум) | Синхронно REST (HTTP), асинхронно RabbitMQ с Topic Exchange; RestClient + Spring HTTP Service Clients для исходящих REST-запросов ([0037](0037-rest-http-service-clients.md)); Transactional Outbox и идемпотентная обработка событий, детали контрактов и доставки проектируются ([0024](0024-interservice-communication.md), [0027](0027-transactional-outbox.md), [0028](0028-rabbitmq-topic-exchange.md)) |
-| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) для периодических проверок; PostgreSQL хранит прикладное состояние ожидающих операций ([0044](0044-spring-scheduler.md)) |
+| Планирование фоновых операций | Spring Scheduler (`@Scheduled`) для периодических проверок; прикладная логика определяет подлежащие выполнению операции по предметным данным ([0065](0065-mvp-spring-scheduler.md), [0044](0044-spring-scheduler.md)) |
 | Уведомления | Внутренние и браузерные push-уведомления через Notification ([0023](0023-service-decomposition.md)) |
 | Инфраструктура развёртывания | Docker, Docker Compose, Nginx, контейнер монолитного backend и инфраструктура в MVP, отдельные контейнеры микросервисов в плане-максимуме ([0047](0047-docker-compose-nginx.md)) |
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
@@ -126,3 +126,4 @@
 | 0062 | [Архитектура MVP — прямые вызовы и Spring Application Events](0062-monolith-module-communication.md) | Архитектура | Принято |
 | 0063 | [Архитектура MVP — PostgreSQL с отдельными схемами модулей](0063-monolith-database-schemas.md) | Архитектура | Принято |
 | 0064 | [Безопасность MVP — Spring Security и JWT](0064-monolith-spring-security-jwt.md) | Архитектура | Принято |
+| 0065 | [Архитектура MVP — периодические фоновые операции через Spring Scheduler](0065-mvp-spring-scheduler.md) | Архитектура | Принято |
