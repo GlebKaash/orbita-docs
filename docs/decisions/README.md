@@ -14,7 +14,7 @@
 | Файловые вложения | В описании собственных задач и целей в MVP ([0042](0042-task-goal-file-attachments.md)); Works управляет метаданными в PostgreSQL, доступом и содержимым в S3-совместимом хранилище ([0043](0043-s3-attachment-storage.md)); React Dropzone, Drag & Drop, выбор и вставка файлов, собственная HTTP-загрузка ([0072](0072-attachment-upload-ui.md)) |
 | Удаление и отмена | Два смысла удаления задачи; общая очередь задач и целей на пользователя: 30 секунд, максимум три, FIFO; задачи удаляемой цели сохраняются без связей ([0017](0017-deletion-and-undo.md)) |
 | Ценности | Исключены из концепции ([0005](0005-task-goal-model.md)) |
-| Привычки | Входят в MVP; детали проектируются ([0067](0067-expanded-mvp-scope.md)) |
+| Привычки | Входят в MVP; отдельная страница в Sidebar ([0067](0067-expanded-mvp-scope.md), [0074](0074-navigation-and-interface-layout.md)); предметные детали проектируются |
 | Ретроспективы | Недельная по задачам и месячная по целям; один окончательный отчёт на вид и период, без повторной генерации ([0018](0018-final-retrospectives.md), [0013](0013-product-domain-refinement.md)); отдельный анализ цели и исторический контекст — MVP ([0067](0067-expanded-mvp-scope.md)) |
 | Todoist | Обязательная интеграция MVP: импорт задач; экспорт собственных задач и двусторонняя синхронизация — план-максимум ([0051](0051-integration-scope.md), пересматривает [0003](0003-mvp-integrations.md)) |
 | Google Calendar | Обязательная интеграция MVP: импорт календарей и мероприятий; экспорт собственных мероприятий и двусторонняя синхронизация — план-максимум ([0051](0051-integration-scope.md)) |
@@ -25,7 +25,7 @@
 | AI-чат | Опциональное направление плана-максимума ([0053](0053-post-mvp-features.md)) |
 | Dashboard | Обзор и Kanban (категориальная и статусная доски), сохраняемые конфигурации категорий ([0013](0013-product-domain-refinement.md), уточняет [0008](0008-customizable-dashboard.md)) |
 | Календарь | Собственные мероприятия и задачи по запланированным датам в Works; импорт внешних мероприятий через Integrations ([0052](0052-calendar-events.md)); задача относится к нулю или одному мероприятию, связь не меняет дату планирования ([0055](0055-calendar-task-cardinality.md)) |
-| Pomodoro | MVP: глобально доступный таймер, оконные режимы, настройки интервалов и звука, опциональная связь с задачей, история в Works/PostgreSQL, статистика Analytics и AI ([0073](0073-pomodoro-focus-sessions.md)); синхронизация и игровые механики проектируются отдельно |
+| Pomodoro | MVP: отдельная страница с входом через угловое меню, глобально доступный таймер и дополнительные оконные режимы, настройки интервалов и звука, опциональная связь с задачей, история в Works/PostgreSQL, статистика Analytics и AI ([0073](0073-pomodoro-focus-sessions.md)); синхронизация и игровые механики проектируются отдельно |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
 | Архитектура | MVP — модульный монолит на Gradle Multi-Project ([0058](0058-gradle-multi-project-monolith.md)); план-максимум — семь микросервисов Identity, Works, Integrations, Gamification, Analytics, AI, Notification ([0057](0057-monolith-mvp-microservices-max.md), [0023](0023-service-decomposition.md)) |
@@ -33,6 +33,7 @@
 | Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) и Package by Feature в семи предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md), [0061](0061-monolith-package-by-feature.md)) |
 | Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Навигация и интерфейсы | MVP — семь страниц Sidebar, отдельная страница Pomodoro и интерфейс аутентификации, меню аккаунта с попапами аккаунта и настроек, угловое меню с созданием задачи, Pomodoro и уведомлениями; план-максимум — база знаний и Bottom Sheet голосового ввода ([0074](0074-navigation-and-interface-layout.md)) |
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)) |
 | Базовый стек backend | Kotlin/JVM, Spring Boot, Gradle Kotlin DSL ([0033](0033-backend-core-stack.md)); JDK 25 LTS, Gradle Version Catalog и BOM, актуальные стабильные совместимые версии ([0050](0050-jdk-and-dependency-management.md)) |
 | Веб-обработка и конкурентность | Spring MVC + Virtual Threads; Kotlin Coroutines применяются выборочно ([0034](0034-backend-concurrency-model.md)) |
@@ -137,3 +138,4 @@
 | 0071 | [Создание задач — естественные даты и голосовой ввод](0071-natural-language-task-capture.md) | Продукт / Архитектура | Принято |
 | 0072 | [Файловые вложения MVP — Drag & Drop и React Dropzone](0072-attachment-upload-ui.md) | Продукт / Архитектура | Принято |
 | 0073 | [Pomodoro MVP — фокус-сессии, таймер и аналитика](0073-pomodoro-focus-sessions.md) | Продукт / Архитектура | Принято |
+| 0074 | [Веб-интерфейс — навигация, аккаунт, угловое меню и форматы экранов](0074-navigation-and-interface-layout.md) | Продукт / Интерфейс | Принято |
