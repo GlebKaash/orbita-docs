@@ -22,6 +22,8 @@
 | Модель конкурентности | Virtual Threads — основной механизм обработки запросов и блокирующего I/O; Kotlin Coroutines — выборочно, утверждено |
 | Периодический запуск фоновых операций | Spring Scheduler (`@Scheduled`), утверждено; прикладная логика определяет операции по предметным данным ([решение 0065](../decisions/0065-mvp-spring-scheduler.md)) |
 | Frontend | React + TypeScript, Vite, SPA и Package by Feature, утверждено |
+| Распознавание дат в тексте | Natural Language Date Parsing в MVP; `chrono-node` — кандидат, проверка русского языка перед окончательным выбором ([решение 0071](../decisions/0071-natural-language-task-capture.md)) |
+| Голосовое создание задач | Speech-to-Text + LLM через Spring AI, план-максимум; конкретные модели и провайдеры уточняются ([решение 0071](../decisions/0071-natural-language-task-capture.md)) |
 | Мобильный веб | Полноценный адаптивный веб-интерфейс в MVP, функциональная равноценность мобильной и десктопной версий; детали PWA проектируются отдельно ([решение 0068](../decisions/0068-responsive-web-mvp.md)) |
 | AI | Spring AI, утверждено; версия уточняется |
 | HTTP-клиенты (внешние API и межсервисные вызовы в плане-максимуме) | RestClient + Spring HTTP Service Clients, утверждено |
