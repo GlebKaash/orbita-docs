@@ -118,3 +118,4 @@ Kanban представляет единую систему пользовате
 - [Решение 0083](../../../decisions/0083-unified-task-lists-and-ui.md)
 - [Решение 0084](../../../decisions/0084-kanban-forward-flow-and-undo.md)
 - [Решение 0085](../../../decisions/0085-task-row-alignment-and-toast-dismissal.md)
+- [Решение 0087](../../../decisions/0087-task-completion-timestamp-format.md)
