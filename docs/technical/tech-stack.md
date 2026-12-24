@@ -31,7 +31,7 @@
 | HTTP-клиенты (внешние API и межсервисные вызовы в плане-максимуме) | RestClient + Spring HTTP Service Clients, утверждено |
 | Загрузка вложений frontend | React Dropzone для выбора и Drag & Drop файлов; собственная реализация HTTP-загрузки в MVP ([решение 0072](../decisions/0072-attachment-upload-ui.md)) |
 | Объектное хранилище | S3-совместимое хранилище для вложений, утверждено; конкретная реализация и SDK уточняются |
-| Аутентификация и авторизация | MVP: Identity на Spring Security, JWT Access Token, Refresh Token, PasswordEncoder ([решение 0064](../decisions/0064-monolith-spring-security-jwt.md)); план-максимум: Spring Authorization Server, OAuth 2.0 и OpenID Connect, утверждено |
+| Аутентификация и авторизация | С MVP Identity на Spring Security с Authorization Server, OAuth 2.0, OpenID Connect, JWT Access Token, Refresh Token и PasswordEncoder ([0142](../decisions/0142-identity-oauth-mvp.md)) |
 | Тестирование backend | JUnit Jupiter (основной), MockK, Testcontainers, WireMock и Spring Boot Test, утверждено |
 | Контейнеризация и развёртывание | Docker + Docker Compose, утверждено |
 | Reverse proxy и раздача frontend | Nginx, утверждено |

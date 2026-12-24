@@ -29,7 +29,7 @@
 - Модульный монолит Spring Boot на Gradle Multi-Project Build: семь предметных подпроектов с Hexagonal Architecture и Package by Feature и запускаемый подпроект `app`; доменная модель и проектирование внутренней структуры с учётом будущего выделения сервисов.
 - Kotlin/JVM на JDK 25 LTS, Spring Boot, Spring MVC с Virtual Threads и Gradle Kotlin DSL; Gradle Version Catalog и BOM; выборочное применение Kotlin Coroutines.
 - PostgreSQL (одна БД с отдельными схемами модулей и владением собственными таблицами), Spring Data JPA + Hibernate и миграции через Liquibase; S3-совместимое хранилище вложений.
-- Аутентификация посредством собственного Identity на Spring Security: JWT Access Token, Refresh Token и хеширование паролей через PasswordEncoder.
+- Identity на Spring Security с Authorization Server, OAuth 2.0 и OpenID Connect, JWT Access Token, Refresh Token и PasswordEncoder.
 - Разграничение пользовательских данных.
 - Начальный REST API, генерация OpenAPI по Code-first через springdoc-openapi в CI/CD; взаимодействие модулей через публичные интерфейсы и Spring Application Events с выборочной асинхронной обработкой.
 - Периодические фоновые проверки посредством Spring Scheduler; предметная логика определяет необходимые операции по сохранённым данным. Детали надёжной обработки проектируются отдельно.
@@ -152,7 +152,7 @@
 
 - Последовательное выделение семи сервисов, перенос данных из схем монолита в отдельные БД сервисов (Database per Service).
 - REST для синхронного взаимодействия, RabbitMQ Topic Exchange для событий, Transactional Outbox и идемпотентная обработка.
-- Spring Authorization Server с OAuth 2.0/OIDC для внутренней аутентификации и авторизации.
+- Выделение Identity с сохранением протоколов входа и доступа. Настройка проверки токенов и полномочий в каждом сервисе.
 - Независимая сборка и развёртывание сервисов, адаптация CI/CD и наблюдаемости к распределённой системе.
 - Проверка сохранения существующих пользовательских сценариев, включая frontend.
 

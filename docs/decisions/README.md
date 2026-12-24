@@ -48,7 +48,7 @@
 | CI/CD | GitHub Actions и GHCR в пределах бесплатного использования, первоначально ручной запуск развёртывания ([0048](0048-github-actions-ghcr.md)) |
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; полный стек в MVP и плане-максимуме, дополнительные метрики по необходимости ([0066](0066-mvp-observability-stack.md)) |
 | Размещение | Self-hosted для личного использования: личный домен или локальная сеть, в том числе VPN; без публичного сервиса ([0010](0010-private-deployment.md)) |
-| Аутентификация и авторизация | MVP: Identity на Spring Security, JWT Access Token, Refresh Token и PasswordEncoder ([0064](0064-monolith-spring-security-jwt.md)); план-максимум: Spring Authorization Server, OAuth 2.0 и OpenID Connect ([0039](0039-oauth2-oidc-jwt.md)); OAuth 2.0 внешних интеграций независим от внутреннего механизма |
+| Аутентификация и авторизация | С MVP Spring Security Authorization Server, OAuth 2.0, OpenID Connect и JWT ([0142](0142-identity-oauth-mvp.md)). Внешние интеграции независимы. |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
 | Android | Отдельное приложение в плане-максимуме, стек и объём функций открыты ([0141](0141-android-client-scope.md)) |
 | Мобильный веб | Полноценная мобильная адаптация и функциональная равноценность в MVP ([0068](0068-responsive-web-mvp.md)); публикация в App Store и Google Play исключена ([0010](0010-private-deployment.md)) |
@@ -207,3 +207,4 @@
 | 0139 | [Планирование раздела «Холст» в боковом меню](0139-canvas-planning.md) | Планирование | Принято |
 | 0140 | [Планирование полного дизайн-проекта в Figma](0140-figma-design-system-planning.md) | Планирование / Интерфейс | Принято |
 | 0141 | [Отдельное приложение Android в плане-максимуме](0141-android-client-scope.md) | Продукт / Планирование | Принято |
+| 0142 | [OAuth 2.0 и OpenID Connect с MVP](0142-identity-oauth-mvp.md) | Архитектура | Принято |
