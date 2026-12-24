@@ -25,7 +25,7 @@
 | Распознавание дат в тексте | Natural Language Date Parsing в MVP; `chrono-node` — кандидат, проверка русского языка перед окончательным выбором ([решение 0071](../decisions/0071-natural-language-task-capture.md)) |
 | Голосовое создание задач | Speech-to-Text + LLM через Spring AI, план-максимум; конкретные модели и провайдеры уточняются ([решение 0071](../decisions/0071-natural-language-task-capture.md)) |
 | Иконки frontend | Lucide (`lucide-react`) — начальный набор иконок; тематический набор может быть подобран при дальнейшем развитии дизайна ([решение 0076](../decisions/0076-orbita-workspace-specification.md)) |
-| Android | Отдельный клиент в плане-максимуме, технологии обсуждаются |
+| Android | Kotlin, Jetpack Compose, MVVM, UDF, Package by Feature, Coroutines, Flow и StateFlow ([Android](android.md)) |
 | Мобильный веб | Полноценный адаптивный веб-интерфейс в MVP, функциональная равноценность мобильной и десктопной версий; детали PWA проектируются отдельно ([решение 0068](../decisions/0068-responsive-web-mvp.md)) |
 | AI | Spring AI, утверждено; версия уточняется |
 | HTTP-клиенты (внешние API и межсервисные вызовы в плане-максимуме) | RestClient + Spring HTTP Service Clients, утверждено |
@@ -54,4 +54,4 @@ Spring AI утверждён для взаимодействия с LLM в фу�
 
 Для тестирования backend JUnit Jupiter используется как основной тестовый фреймворк. В зависимости от задачи применяются MockK (имитация зависимостей), Testcontainers (интеграционные тесты с реальными инфраструктурными компонентами), WireMock (имитация HTTP API) и Spring Boot Test (тестирование компонентов Spring и их взаимодействия). Дополнительные библиотеки подключаются там, где необходимы; см. [решение 0046](../decisions/0046-backend-testing-stack.md).
 
-Для отдельного приложения Android в плане-максимуме (решение [0141](../decisions/0141-android-client-scope.md)) стек пока открыт. Kotlin Multiplatform и Compose остаются кандидатами. Выбор JDK 25 LTS относится к серверу. Требования к инструментам сборки Android определяются отдельно.
+Для отдельного приложения Android в плане-максимуме (решение [0141](../decisions/0141-android-client-scope.md)) выбран Jetpack Compose. Выделение общего кода через Kotlin Multiplatform обсуждается. Выбор JDK 25 LTS относится к серверу. Требования к инструментам сборки Android определяются отдельно.
