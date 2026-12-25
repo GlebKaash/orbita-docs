@@ -49,6 +49,7 @@
 | Наблюдаемость | Spring Boot Actuator, Micrometer, OpenTelemetry, Prometheus, Grafana, Grafana Tempo, SLF4J + Logback; полный стек в MVP и плане-максимуме, дополнительные метрики по необходимости ([0066](0066-mvp-observability-stack.md)) |
 | Распространение | Коммерческий продукт, публичный домен, тестирование по приглашениям, возможный выпуск в Google Play и App Store ([0145](0145-product-distribution.md)) |
 | Размещение | Единая кодовая база, Development, Staging, Production и Personal. Удалённый доступ к Home Lab через VPN ([0148](0148-shared-codebase-environments.md)) |
+| Защита данных | Ориентир ASVS Level 2 для веба и backend, поддержка 2FA и четыре категории данных ([0149](0149-security-baseline.md)) |
 | Аутентификация и авторизация | С MVP Spring Security Authorization Server, OAuth 2.0, OpenID Connect и JWT ([0142](0142-identity-oauth-mvp.md)). Внешние интеграции независимы. |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
 | Android | План-максимум [0141](0141-android-client-scope.md), Compose, MVVM, UDF и StateFlow [0143](0143-android-ui-state.md) |
@@ -215,3 +216,4 @@
 | 0146 | [Защита данных пользователей с начала проектирования](0146-product-data-protection.md) | Архитектура / Процесс | Принято |
 | 0147 | [Планирование лицензирования и доступа к исходному коду](0147-licensing-review.md) | Планирование | Принято |
 | 0148 | [Единая кодовая база и окружения ORBITA](0148-shared-codebase-environments.md) | Архитектура | Принято |
+| 0149 | [Проверка безопасности, второй фактор и классификация данных](0149-security-baseline.md) | Архитектура / Процесс | Принято |
