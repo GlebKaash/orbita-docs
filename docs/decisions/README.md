@@ -35,6 +35,7 @@
 | Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) и Package by Feature в семи предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md), [0061](0061-monolith-package-by-feature.md)) |
 | Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
 | Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Проекты | Рабочие пространства для организации материалов без собственного прогресса ([0158](0158-projects.md)) |
 | Холст | Свободная доска, представления существующих задач и целей, виджеты и ИИ-схемы ([0157](0157-canvas.md)) |
 | Навигация и интерфейсы | MVP — семь страниц Sidebar, отдельная страница Pomodoro и интерфейс аутентификации, меню аккаунта с попапами аккаунта и настроек, угловое меню с созданием задачи, Pomodoro и уведомлениями; план-максимум — база знаний и Bottom Sheet голосового ввода ([0074](0074-navigation-and-interface-layout.md)) |
 | Frontend | React + TypeScript, Vite, SPA, Package by Feature ([0040](0040-frontend-stack-and-spa.md)); начальный набор иконок Lucide ([0076](0076-orbita-workspace-specification.md)) |
@@ -228,3 +229,4 @@
 | 0155 | [Необязательные AI Knowledge Profiles и карты содержания](0155-ai-knowledge-profiles.md) | Продукт / Интерфейс | Принято |
 | 0156 | [Сквозной поиск по ORBITA и подключённым источникам](0156-global-search.md) | Продукт | Принято |
 | 0157 | [Холст, связанные карточки и виджеты](0157-canvas.md) | Продукт / Интерфейс | Принято |
+| 0158 | [Проекты и связи с материалами](0158-projects.md) | Продукт / Предметная модель | Принято |
