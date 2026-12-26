@@ -57,7 +57,7 @@
 | Защита данных | Ориентир ASVS Level 2 для веба и backend, поддержка 2FA и четыре категории данных ([0149](0149-security-baseline.md)) |
 | Аутентификация и авторизация | С MVP Spring Security Authorization Server, OAuth 2.0, OpenID Connect и JWT ([0142](0142-identity-oauth-mvp.md)). Внешние интеграции независимы. |
 | Многопользовательский режим | Изолированные учётные записи, без совместных задач или статистики других пользователей |
-| Android | План-максимум [0141](0141-android-client-scope.md), Compose, MVVM, UDF и StateFlow [0143](0143-android-ui-state.md) |
+| Android | План-максимум [0141](0141-android-client-scope.md), Kotlin Multiplatform [0163](0163-kotlin-multiplatform.md), Jetpack Compose, MVVM, UDF и StateFlow [0143](0143-android-ui-state.md) |
 | Скорость интерфейса | Быстрая навигация в основных разделах, тяжёлые функции загружаются по требованию ([0162](0162-interface-performance.md)) |
 | Мобильный веб | Полноценная мобильная адаптация и функциональная равноценность в MVP ([0068](0068-responsive-web-mvp.md)) |
 | StreamShelf | Не входит в текущий обязательный объём |
@@ -236,3 +236,4 @@
 | 0160 | [Открытая базовая версия и самостоятельное развёртывание](0160-open-distribution.md) | Продукт / Планирование | Принято |
 | 0161 | [Принципы модульности и границы сервисов](0161-module-boundaries.md) | Архитектура | Принято |
 | 0162 | [Быстрая навигация и загрузка по требованию](0162-interface-performance.md) | Интерфейс | Принято |
+| 0163 | [Kotlin Multiplatform для мобильного клиента](0163-kotlin-multiplatform.md) | Технологический стек | Принято |

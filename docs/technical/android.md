@@ -10,6 +10,10 @@
 
 Для [Холста](website/pages/canvas.md#android) сначала реализовать просмотр и работу с личными комментариями.
 
+## Общий мобильный код
+
+Для переиспользования логики между Android и возможным клиентом iOS выбран Kotlin Multiplatform (KMP). Состав общего кода и использование Compose Multiplatform (CMP) для интерфейса остаются [вопросами на обсуждение](../product/open-questions.md). См. [0163](../../docs/decisions/0163-kotlin-multiplatform.md).
+
 ## Архитектура клиента
 
 Использовать Kotlin и организацию по функциональным областям (Package by Feature). В Model–View–ViewModel (MVVM) действует однонаправленный поток данных (Unidirectional Data Flow, UDF).
