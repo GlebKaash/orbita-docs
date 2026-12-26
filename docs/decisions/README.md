@@ -30,11 +30,11 @@
 | Pomodoro | MVP: отдельная страница с входом через угловое меню, глобально доступный таймер и дополнительные оконные режимы, настройки интервалов и звука, без привязки к задачам ([0096](0096-independent-pomodoro.md)), история в Works/PostgreSQL, статистика Analytics и AI ([0073](0073-pomodoro-focus-sessions.md)); синхронизация и игровые механики проектируются отдельно |
 | Геймификация | XP пользователя, достижения, серии и заморозка; без персонажа, уровней и визуального роста ([0013](0013-product-domain-refinement.md), пересматривает [0006](0006-character-achievements.md)) |
 | Система «орбит» | Концепция не утверждена |
-| Архитектура | MVP — модульный монолит на Gradle Multi-Project ([0058](0058-gradle-multi-project-monolith.md)); план-максимум — семь микросервисов Identity, Works, Integrations, Gamification, Analytics, AI, Notification ([0057](0057-monolith-mvp-microservices-max.md), [0023](0023-service-decomposition.md)) |
+| Архитектура | MVP — модульный монолит на Gradle Multi-Project ([0058](0058-gradle-multi-project-monolith.md)); план-максимум — поэтапное выделение микросервисов без фиксированного количества модулей и сервисов ([0057](0057-monolith-mvp-microservices-max.md), [0161](0161-module-boundaries.md)) |
 | Моделирование бизнес-логики модулей MVP и будущих микросервисов ([0060](0060-monolith-domain-modeling.md)) | DDD: Works, Gamification, Identity; функциональное моделирование: Analytics; Transaction Script: AI, Integrations, Notification и Identity (совместно с доменной моделью в Notification и Identity) ([0029](0029-domain-modeling-approaches.md)) |
-| Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) и Package by Feature в семи предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md), [0061](0061-monolith-package-by-feature.md)) |
-| Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех семи микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
-| Репозитории | Monorepo для монолитного backend MVP, семи будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
+| Внутренняя архитектура MVP | Hexagonal Architecture (Ports and Adapters) и Package by Feature в предметных модулях с детализацией по необходимости ([0059](0059-hexagonal-monolith.md), [0061](0061-monolith-package-by-feature.md)) |
+| Внутренняя архитектура микросервисов плана-максимума | Hexagonal Architecture (Ports and Adapters) и Package by Feature во всех микросервисах ([0030](0030-hexagonal-architecture.md), [0031](0031-package-by-feature.md)) |
+| Репозитории | Monorepo для монолитного backend MVP, будущих сервисов, frontend и инфраструктурных конфигураций; отдельный репозиторий документации ([0032](0032-source-monorepo.md)) |
 | Проекты | Рабочие пространства для организации материалов без собственного прогресса ([0158](0158-projects.md)) |
 | Холст | Свободная доска, представления существующих задач и целей, виджеты и ИИ-схемы ([0157](0157-canvas.md)) |
 | Навигация и интерфейсы | MVP — шесть страниц Sidebar, отдельная страница Pomodoro и интерфейс аутентификации, меню аккаунта с попапами аккаунта и настроек, угловое меню с созданием задачи, Pomodoro и уведомлениями; план-максимум — привычки, база знаний и Bottom Sheet голосового ввода ([0074](0074-navigation-and-interface-layout.md)) |
@@ -233,3 +233,4 @@
 | 0158 | [Проекты и связи с материалами](0158-projects.md) | Продукт / Предметная модель | Принято |
 | 0159 | [Перенос привычек в план-максимум](0159-habits-scope.md) | Продукт / Планирование | Принято |
 | 0160 | [Открытая базовая версия и самостоятельное развёртывание](0160-open-distribution.md) | Продукт / Планирование | Принято |
+| 0161 | [Принципы модульности и границы сервисов](0161-module-boundaries.md) | Архитектура | Принято |
